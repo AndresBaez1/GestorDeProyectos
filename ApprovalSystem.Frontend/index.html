@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de Proyectos</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/modern.css">
+</head>
+
+<body class="bg-light">
+
+  <nav class="navbar-enterprise d-none">
+    <div class="container-wide d-flex justify-content-between align-items-center">
+
+      <div class="navbar-brand-group">
+        <div class="brand-logo"><i class="bi bi-kanban"></i></div>
+        <div class="brand-info">
+          <h1>Gestión de Proyectos</h1>
+          <small>Panel Administrativo</small>
+        </div>
+      </div>
+
+      <div class="navbar-actions">
+        <button id="btn-new-project" class="btn btn-nav btn-nav-create">
+          <i class="bi bi-plus-lg"></i> Crear Proyecto
+        </button>
+
+        <div class="user-profile-card">
+          <div class="user-avatar-large" id="user-initial">U</div>
+          <div class="user-details">
+            <span class="user-name" id="user-name">Cargando...</span>
+            <span class="user-role-badge" id="user-role">...</span>
+          </div>
+        </div>
+
+        <button id="btn-logout" class="btn btn-nav btn-nav-logout" type="button">
+          <i class="bi bi-power"></i> SALIR
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <main id="app-content" class="main-container container-wide py-4">
+  </main>
+
+  <div id="modal-logout" class="modal-overlay d-none">
+    <div class="modal-card">
+      <div class="text-center mb-4">
+        <div class="icon-box">
+          <i class="bi bi-exclamation-lg"></i>
+        </div>
+        <h4 class="modal-title">¿Cerrar Sesión?</h4>
+      </div>
+      <div class="modal-body mb-4">
+        <p>Estás a punto de salir del sistema. Tendrás que volver a ingresar tus credenciales.</p>
+      </div>
+      <div class="modal-footer">
+        <button id="btn-cancel-logout" class="btn btn-light border" type="button">Cancelar</button>
+        <button id="btn-confirm-logout" class="btn btn-danger" type="button">Sí, Salir</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

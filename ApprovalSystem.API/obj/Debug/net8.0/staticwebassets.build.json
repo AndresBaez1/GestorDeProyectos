@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "YFFrNeZmB8l+0DJFMElFDEbao1pS/fWc80KtEgOO+TM=",
+  "Source": "ApprovalSystem.API",
+  "BasePath": "_content/ApprovalSystem.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,76 @@
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Application.dll
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Application.pdb
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\bin\Debug\net8.0\Application.dll
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\bin\Debug\net8.0\Application.pdb
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+C:\Users\andre\Desktop\Andres_Baez_TP1_Proyecto_de_software - copia\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Application.dll
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Application.pdb
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+C:\Users\andre\Desktop\Andres_Baez_TP2_Proyecto_de_software\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\bin\Debug\net8.0\Application.dll
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\bin\Debug\net8.0\Domain.dll
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\bin\Debug\net8.0\Application.pdb
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\bin\Debug\net8.0\Domain.pdb
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+C:\Users\andre\Desktop\TP3_ANDRES_BAEZ\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll

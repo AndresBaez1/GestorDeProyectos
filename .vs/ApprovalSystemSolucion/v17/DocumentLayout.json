@@ -1,0 +1,310 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DC5D06-F6E6-DED4-7152-1126BBCF007D}|ApprovalSystem.API\\ApprovalSystem.API.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\approvalsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80DC5D06-F6E6-DED4-7152-1126BBCF007D}|ApprovalSystem.API\\ApprovalSystem.API.csproj|solutionrelative:approvalsystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\infrastructure\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\infrastructure\\persistence\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistence\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DC5D06-F6E6-DED4-7152-1126BBCF007D}|ApprovalSystem.API\\ApprovalSystem.API.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\approvalsystem.api\\controllers\\projectproposalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80DC5D06-F6E6-DED4-7152-1126BBCF007D}|ApprovalSystem.API\\ApprovalSystem.API.csproj|solutionrelative:approvalsystem.api\\controllers\\projectproposalscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\infrastructure\\persistence\\data\\projecttypedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistence\\data\\projecttypedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\infrastructure\\persistence\\data\\areadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistence\\data\\areadata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\infrastructure\\repositories\\arearepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\arearepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DC5D06-F6E6-DED4-7152-1126BBCF007D}|ApprovalSystem.API\\ApprovalSystem.API.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\approvalsystem.api\\controllers\\metadatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80DC5D06-F6E6-DED4-7152-1126BBCF007D}|ApprovalSystem.API\\ApprovalSystem.API.csproj|solutionrelative:approvalsystem.api\\controllers\\metadatacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\application\\dtos\\projectproposaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\dtos\\projectproposaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\application\\dtos\\approvalstepdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\dtos\\approvalstepdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\application\\dtos\\idnamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\dtos\\idnamedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\application\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\application\\dtos\\projectshortdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\dtos\\projectshortdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\infrastructure\\repositories\\projectproposalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\projectproposalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DC5D06-F6E6-DED4-7152-1126BBCF007D}|ApprovalSystem.API\\ApprovalSystem.API.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\approvalsystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{80DC5D06-F6E6-DED4-7152-1126BBCF007D}|ApprovalSystem.API\\ApprovalSystem.API.csproj|solutionrelative:approvalsystem.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80DC5D06-F6E6-DED4-7152-1126BBCF007D}|ApprovalSystem.API\\ApprovalSystem.API.csproj|c:\\users\\andre\\desktop\\tp3_andres_baez\\approvalsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{80DC5D06-F6E6-DED4-7152-1126BBCF007D}|ApprovalSystem.API\\ApprovalSystem.API.csproj|solutionrelative:approvalsystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DesignTimeDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\Persistence\\DesignTimeDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\DesignTimeDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\Persistence\\DesignTimeDbContextFactory.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\DesignTimeDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T06:35:25.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T06:19:47.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T06:11:49.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApprovalStepDto.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Application\\Dtos\\ApprovalStepDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\ApprovalStepDto.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Application\\Dtos\\ApprovalStepDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\ApprovalStepDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T13:18:36.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Application\\Dtos\\UserDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\UserDto.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Application\\Dtos\\UserDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T12:41:51.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProjectShortDto.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Application\\Dtos\\ProjectShortDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\ProjectShortDto.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Application\\Dtos\\ProjectShortDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\ProjectShortDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T10:27:05.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\ApprovalSystem.API\\Program.cs",
+              "RelativeDocumentMoniker": "ApprovalSystem.API\\Program.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\ApprovalSystem.API\\Program.cs",
+              "RelativeToolTip": "ApprovalSystem.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T03:34:09.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\UnitOfWork.cs",
+              "RelativeToolTip": "Infrastructure\\UnitOfWork.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAA7wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T06:36:06.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProjectProposalsController.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\ApprovalSystem.API\\Controllers\\ProjectProposalsController.cs",
+              "RelativeDocumentMoniker": "ApprovalSystem.API\\Controllers\\ProjectProposalsController.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\ApprovalSystem.API\\Controllers\\ProjectProposalsController.cs",
+              "RelativeToolTip": "ApprovalSystem.API\\Controllers\\ProjectProposalsController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAmwH0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T03:35:01.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProjectProposalDto.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Application\\Dtos\\ProjectProposalDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\ProjectProposalDto.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Application\\Dtos\\ProjectProposalDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\ProjectProposalDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T10:50:36.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AreaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\Repositories\\AreaRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\AreaRepository.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\Repositories\\AreaRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\AreaRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T20:32:51.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AreaData.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\Persistence\\Data\\AreaData.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Data\\AreaData.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\Persistence\\Data\\AreaData.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Data\\AreaData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T20:33:31.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProjectTypeData.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\Persistence\\Data\\ProjectTypeData.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistence\\Data\\ProjectTypeData.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\Persistence\\Data\\ProjectTypeData.cs",
+              "RelativeToolTip": "Infrastructure\\Persistence\\Data\\ProjectTypeData.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T20:34:02.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IdNameDto.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Application\\Dtos\\IdNameDto.cs",
+              "RelativeDocumentMoniker": "Application\\Dtos\\IdNameDto.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Application\\Dtos\\IdNameDto.cs",
+              "RelativeToolTip": "Application\\Dtos\\IdNameDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T10:53:03.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProjectProposalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\Repositories\\ProjectProposalRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\ProjectProposalRepository.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\Infrastructure\\Repositories\\ProjectProposalRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\ProjectProposalRepository.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAA6wJIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T06:19:46.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MetadataController.cs",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\ApprovalSystem.API\\Controllers\\MetadataController.cs",
+              "RelativeDocumentMoniker": "ApprovalSystem.API\\Controllers\\MetadataController.cs",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\ApprovalSystem.API\\Controllers\\MetadataController.cs",
+              "RelativeToolTip": "ApprovalSystem.API\\Controllers\\MetadataController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-17T03:34:50.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\ApprovalSystem.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ApprovalSystem.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\ApprovalSystem.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ApprovalSystem.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-17T03:35:24.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\ApprovalSystem.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ApprovalSystem.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\andre\\Desktop\\TP3_ANDRES_BAEZ\\ApprovalSystem.API\\appsettings.json",
+              "RelativeToolTip": "ApprovalSystem.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-17T03:34:29.367Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
